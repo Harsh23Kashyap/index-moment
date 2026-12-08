@@ -3,8 +3,9 @@
   "created_utc": "2026-12-08T15:50:12.703066+00:00",
   "cases": 1989,
   "files": {
-    "SOURCE_LEDGER.md": "eb2e8f2bbaf718778396b85f560cc473263b3cbc3e82eca5867a2c52f0744625",
-    "PROTOCOL.md": "aed5c29d106b4c5cb3db1527c5fa27f7efe383ea6a8768d8876e1a4afb13c982",
+    "SOURCE_LEDGER.md": "10df6e0a56e1b415be2181a23c92cc89a8277408fb8c732d00da1c7e238d410b",
+    "PROTOCOL.md": "71f406eea91958fcc70bd942dabca9f50bc3e2d6133ef97fd512b66a445465ae",
     "inputs/cases.json": "c58d42c39a9a49171fa71dd56be3c9ca5ee67d2ef9adebceffa5202eb4236c30"
-  }
+  },
+  "preimplementation_note": "Source and protocol prose spacing was cleaned before any implementation or evaluation; hypothesis, cohort and method definitions unchanged."
 }
